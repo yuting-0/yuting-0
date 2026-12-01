@@ -12,7 +12,7 @@ Developing an identity document fraud detection system as part of a Verizon indu
 **NYC Housing Data Warehouse**  
 Profiled January 2026 samples of 99K+ NYC 311 housing complaints and 63K+ HPD violation records to assess data quality and identify trends. Designed a dimensional data warehouse with separate complaint and violation fact tables, shared location and date dimensions, and BBL-based geographic matching. Identified 6,957 shared BBL values, with 62.79% of 311 sample records sharing a BBL with the HPD sample. Moving into dbt development to build data transformation models.
 
-**Mashable News Popularity by Channel**
+**Mashable News Popularity by Channel**  
 Do the drivers of article shares differ across topic channels? Used linear regression on 33,500+ Mashable articles to compare how weekend publishing, images, videos, and subjectivity relate to shares in each channel. Python, pandas, statsmodels.
 
 ## Technical Skills
